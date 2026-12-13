@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hi there, I'm Fábio 👋
 
-<!--
-**m4gnnoai/m4gnnoai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Mobile AI Developer | Building in public
 
-Here are some ideas to get you started:
+**My Journey:**
+- ✅ Phase 0 [IN PROGRESS] - Algorithms & Logic
+- ⏳ Phase 1 - Kotlin
+- ⏳ Phase 2 - Android with Kotlin
+- ⏳ Phase 3 - Mobile + AI
+- 🎯 Next - AI Engineer -> FDE
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently learning:** Algorithms 
+
+**Goal:** Get a remote job abroad as a Mobile AI Developer
+
+📍 Belo Horizonte, Brazil

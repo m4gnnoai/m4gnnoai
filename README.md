@@ -1,4 +1,4 @@
-### Hi there, I'm Fábio 👋
+### Hi there, I'm Fábio Magno 👋
 
 Aspiring Mobile AI Developer | Building in public
 

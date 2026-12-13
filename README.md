@@ -3,7 +3,7 @@
 Aspiring Mobile AI Developer | Building in public
 
 **My Journey:**
-- ✅ Phase 0 [IN PROGRESS] - Algorithms & Logic
+- ⏳ Phase 0 [IN PROGRESS] - Algorithms & Logic
 - ⏳ Phase 1 - Kotlin
 - ⏳ Phase 2 - Android with Kotlin
 - ⏳ Phase 3 - Mobile + AI
